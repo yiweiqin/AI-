@@ -1,0 +1,7 @@
+run_id,initial_soc,duration_sec,drone_final_soc,force_land_triggered,trigger_reasons,force_land_final_soc,force_land_final_altitude,landing_time_sec
+1,40,15,40.0,True,迎角=-1°<0°,15.0,0,0.0
+2,40,30,39.97,True,迎角=-1°<0°,14.47,0,0.0
+3,50,15,50.01,True,迎角=-1°<0°,25.01,0,0.0
+4,50,30,49.99,True,迎角=-1°<0°,24.49,0,0.0
+5,60,15,60.01,True,迎角=-1°<0°,34.51,0,0.0
+6,60,30,59.99,True,迎角=-1°<0°,34.49,0,0.0

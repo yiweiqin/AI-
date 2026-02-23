@@ -1,0 +1,39 @@
+{
+  "system_steady": {
+    "cruise_power_W": 300,
+    "climb_power_W": 480,
+    "descend_power_W": 200,
+    "fuel_cell_eff": 0.5,
+    "battery_soc_min": 0.2
+  },
+  "aero": {
+    "wing_area_m2": 0.5,
+    "ar": 8,
+    "cd0": 0.02,
+    "cl_alpha_per_deg": 0.1
+  },
+  "mass_kg": 5.0,
+  "motor_prop": {
+    "max_power_W": 800,
+    "prop_efficiency": 0.7,
+    "max_thrust_N": 50
+  },
+  "fuel_cell": {
+    "max_power_W": 500,
+    "min_power_W": 50,
+    "eff_nominal": 0.5
+  },
+  "hydrogen_tank": {
+    "volume_L": 5,
+    "max_pressure_MPa": 35,
+    "max_flow_g_per_s": 0.5
+  },
+  "gnc": {
+    "kp_altitude": 0.05,
+    "ki_altitude": 0.01,
+    "kp_airspeed": 2.0
+  },
+  "allocation": {},
+  "drone": {},
+  "force_land_initial": {}
+}

@@ -1,0 +1,11 @@
+序号,名称,型号,数量,单位,备注/供应商,与config参数对应
+1,锂电池,,1,块,待导师确认,config battery_capacity
+2,燃料电池,,1,台,1000W 实物; 与导师确认型号,fuel_cell max_power_W
+3,氢罐,,1,个,容积/压力与config_full hydrogen_tank一致,hydrogen_tank volume_L
+4,电机,,1,台,,motor_prop max_power_W
+5,螺旋桨,,1,套,,motor_prop prop_efficiency
+6,太阳能/光湿板,,1,套,,allocation/drone 发电功率
+7,DC-DC转换器,,1,台,待导师确认,BOM
+8,飞控,,1,台,,GNC/实飞
+9,舵机,,若干,个,,GNC
+10,其他线缆/结构件,,若干,,采购前与导师确认,

@@ -1,0 +1,12 @@
+{
+  "name": "default_cruise",
+  "waypoints": [
+    {"x_m": 0, "h_m": 0, "v_mps": 10, "phase": "climb"},
+    {"x_m": 200, "h_m": 50, "v_mps": 15, "phase": "climb"},
+    {"x_m": 500, "h_m": 100, "v_mps": 25, "phase": "cruise"},
+    {"x_m": 2000, "h_m": 100, "v_mps": 25, "phase": "cruise"},
+    {"x_m": 2200, "h_m": 50, "v_mps": 20, "phase": "descend"},
+    {"x_m": 2400, "h_m": 0, "v_mps": 10, "phase": "descend"}
+  ],
+  "segment_durations_s": [30, 60, 120, 90, 40]
+}
